@@ -1,10 +1,4 @@
-import type { Product } from '../data/products'
-
-type ProductCardProps = {
-  product: Product
-}
-
-function ProductCard({ product }: ProductCardProps) {
+function ProductCard({ product }) {
   return (
     <article className="product-card">
       <img src={product.image} alt={product.name} loading="lazy" />

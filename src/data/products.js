@@ -1,13 +1,4 @@
-export type Product = {
-  id: string
-  name: string
-  description: string
-  price: string
-  category: string
-  image: string
-}
-
-export const products: Product[] = [
+export const products = [
   {
     id: 'p1',
     name: 'Everyday Tote Bag',

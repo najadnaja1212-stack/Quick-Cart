@@ -1,9 +1,4 @@
-type HeaderProps = {
-  title: string
-  subtitle: string
-}
-
-function Header({ title, subtitle }: HeaderProps) {
+function Header({ title, subtitle }) {
   return (
     <header className="app-header">
       <div>
